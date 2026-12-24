@@ -37,7 +37,7 @@ class BookRequest(BaseModel):
                     "title": "The Alchemist",
                     "author": "Michael Blossom",
                     "description": "A philosophical book about a young shepherd's journey to find treasure and discover his personal legend.",
-                    "rating": 5,
+                    "rating": 4,
                     "published_date": 1988
                 }
             ]

@@ -26,7 +26,7 @@ class BookRequest(BaseModel):
     id:Optional[int] =Field(description='ID is not needed on create', default=None)
     title: str = Field(min_length=3)
     author: str = Field(min_length=1)
-    description: str = Field(min_length=100)
+    description: str = Field(min_length=10)
     rating: int = Field(ge=1, le=5)
     published_date: int = Field(ge=0)
 

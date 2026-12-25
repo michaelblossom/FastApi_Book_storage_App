@@ -38,7 +38,7 @@ class BookRequest(BaseModel):
                     "author": "Michael Blossom",
                     "description": "A philosophical book about a young shepherd's journey to find treasure and discover his personal legend.",
                     "rating": 4,
-                    "published_date": 1988
+                    "published_date": 1990
                 }
             ]
         }

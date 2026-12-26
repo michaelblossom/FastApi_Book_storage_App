@@ -27,7 +27,7 @@ class TodoRequest(BaseModel):
     title: str = Field(min_length=5, max_length=50)
     description: str = Field(min_length=5, max_length=200)
     priority: int = Field(ge=1, le=7)
-    duration: int = Field(ge=1, le=8)
+    duration: int = Field(ge=1, le=9)
     completed: bool = False
 
     model_config = {

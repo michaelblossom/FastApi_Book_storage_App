@@ -52,7 +52,7 @@ BOOKS = [
     Book(id=2, title="To Kill a Mockingbird", author="Harper Lee", description="Classic novel", rating=5, published_date=1961),
     Book(id=3, title="The Great Gatsby", author="F. Scott Fitzgerald", description="Classic novel", rating=5, published_date=1926),
     Book(id=4, title="The Catcher in the Rye", author="J.D. Salinger", description="Coming-of-age novel", rating=5, published_date=1952),
-    Book(id=5, title="The Hobbit", author="J.R.R. Tolkien", description="Fantasy novel", rating=5, published_date=1937),
+    Book(id=5, title="The Hobbit", author="J.R.R. Tolkien", description="Fantasy novel", rating=5, published_date=1938),
     Book(id=6, title="The Da Vinci Code", author="Dan Brown", description="Mystery thriller", rating=3, published_date=2004),
 ]
 

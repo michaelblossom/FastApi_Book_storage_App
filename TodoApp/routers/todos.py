@@ -24,7 +24,7 @@ def get_db():
 db_dependency = Annotated[Session, Depends(get_db)]
 
 class TodoRequest(BaseModel):
-    title: str = Field(min_length=8, max_length=60)
+    title: str = Field(min_length=8, max_length=70)
     description: str = Field(min_length=10, max_length=250)
     priority: int = Field(ge=1, le=9)
     duration: int = Field(ge=1, le=10)

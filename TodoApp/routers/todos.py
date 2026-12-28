@@ -37,7 +37,7 @@ class TodoRequest(BaseModel):
                     "title": "List of provisions to buy",
                     "description":"The things that need to be bought include detergents, gesha, Butter, biscuit, corn-flakes, chocolate, sugar, soap, groceries, water, oat",
                     "priority":7,
-                    "duration": 8,
+                    "duration": 9,
                     "completed": False
                 }
             ]
